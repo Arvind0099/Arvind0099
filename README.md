@@ -1,71 +1,135 @@
 <p align="center">
-  <img src="./banner.svg" alt="Arvind — Reverse Engineer, Security Researcher, Backend Developer" width="100%"/>
+  <img src="./banner.svg" alt="Prashant Singh: Android reverse engineering, application security, Go and Python backend" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arvind0099">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FFA3&center=true&vCenter=true&width=640&lines=Tearing+apart+APKs+one+smali+at+a+time;Ghidra+%7C+Frida+%7C+jadx+%7C+apktool;Building+Telegram+bots+in+Go+%26+Python;Backend+services+that+just+don't+break;DRM+%26+Widevine+internals+nerd" alt="Typing SVG"/>
+  <a href="https://prashantlabs.me">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FFA3&center=true&vCenter=true&width=680&lines=Tearing+apart+APKs+one+smali+at+a+time;Ghidra+%7C+Frida+%7C+jadx+%7C+apktool+%7C+Burp;Android+app+security+testing%2C+MASVS-aligned;Go+%26+Python+backends+that+hold+up;16+live+products+on+Cloudflare+Workers" alt="Tearing apart APKs one smali at a time. Ghidra, Frida, jadx, apktool, Burp. Android app security testing. Go and Python backends. 16 live products on Cloudflare Workers."/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Arvind0099&label=profile%20views&color=00d4ff&style=flat-square" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Arvind0099?label=followers&style=flat-square&color=a66bff" alt="Followers"/>
+  <a href="https://prashantlabs.me"><img src="https://img.shields.io/badge/portfolio-prashantlabs.me-00ffa3?style=for-the-badge&labelColor=0a1020" alt="Portfolio: prashantlabs.me"/></a>
+  <a href="https://prashantlabs.me/resume"><img src="https://img.shields.io/badge/r%C3%A9sum%C3%A9-one_page-00d4ff?style=for-the-badge&labelColor=0a1020" alt="Résumé"/></a>
+  <a href="mailto:contact@prashantlabs.me"><img src="https://img.shields.io/badge/email-contact%40prashantlabs.me-a66bff?style=for-the-badge&labelColor=0a1020" alt="Email: contact@prashantlabs.me"/></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/open_to-AppSec_%C2%B7_Android_pentesting_%C2%B7_reverse_engineering-00ffa3?style=flat-square&labelColor=0a1020" alt="Open to AppSec, Android pentesting and reverse engineering roles"/>
+  <img src="https://img.shields.io/badge/based_in-Agra%2C_India-00d4ff?style=flat-square&labelColor=0a1020" alt="Based in Agra, India"/>
+  <img src="https://img.shields.io/badge/MSc-Physics-a66bff?style=flat-square&labelColor=0a1020" alt="MSc Physics"/>
 </p>
 
 ---
 
-### `> cat about.txt`
+### `> cat about.go`
 
 ```go
 package main
 
-type Hacker struct {
-    Handle    string
+type Engineer struct {
+    Name      string
     Roles     []string
     Languages []string
     Toolbox   []string
-    Into      []string
+    OpenTo    []string
 }
 
 func main() {
-    me := Hacker{
-        Handle:    "Arvind0099",
-        Roles:     []string{"Reverse Engineer", "Security Analyst", "Backend Developer", "Telegram Bot Developer"},
-        Languages: []string{"Go", "Python", "Smali", "JavaScript", "C"},
-        Toolbox:   []string{"Ghidra", "jadx", "apktool", "Frida", "Burp Suite", "Wireshark"},
-        Into:      []string{"APK analysis", "Android internals", "DRM / Widevine", "Ethical hacking", "Automation"},
+    me := Engineer{
+        Name:      "Prashant Singh",
+        Roles:     []string{"Android Reverse Engineer", "Application Security Tester", "Backend Developer"},
+        Languages: []string{"Go", "Python", "Smali", "TypeScript", "Java / Kotlin", "C"},
+        Toolbox:   []string{"jadx", "apktool", "Ghidra", "IDA", "Frida", "Burp Suite", "Wireshark"},
+        OpenTo:    []string{"AppSec", "Android pentesting", "Reverse engineering", "Go backend"},
     }
     _ = me
 }
 ```
 
-- 🔬 I take Android apps apart — **APK → smali → native libs** — to understand how they really work
-- 🛡️ Ethical hacker & **security analyst**: static/dynamic analysis, traffic inspection, vuln hunting
-- 🎞️ Deep into **DRM internals** — Widevine CDM, CENC / MP4 encryption, license flows
-- 🤖 I build **Telegram bots** & automation that run 24/7
-- ⚙️ **Backend dev** in **Go** and **Python** — APIs, workers, scrapers, queues
+- 🔬 I take Android apps apart, **APK → smali → native libs**, to see how they really work
+- 🛡️ **Application security testing**: static and dynamic analysis, traffic interception, auth and storage review, mapped to **OWASP MASVS**
+- 🎞️ I study how paid video is protected: **Widevine architecture, CENC / CPIX packaging, licence flows**
+- ⚙️ **Backends in Go and Python**: APIs, workers, queues, bots that run 24/7
+- 🚀 I ship: **16 live products** on Cloudflare Workers, six of them open source below
 
 ---
 
-### 🧰 `> ls ~/stack`
+### `> ./audit --apk target.apk`
 
-**Languages**
+How I work through an Android app, start to finish:
+
+```mermaid
+flowchart LR
+  A["Recon<br/>manifest, permissions,<br/>exported components"] --> B["Static<br/>jadx, apktool, smali,<br/>native .so in Ghidra"]
+  B --> C["Dynamic<br/>Frida hooks, ADB,<br/>runtime tracing"]
+  C --> D["Network<br/>Burp, TLS and pinning,<br/>API auth and sessions"]
+  D --> E["Report<br/>MASVS mapping, severity,<br/>proof of concept, fix"]
+```
+
+| Stage | What I check |
+| --- | --- |
+| **Storage and crypto** | Hard-coded keys, weak modes, secrets in shared preferences, databases and logs |
+| **Auth and sessions** | Token handling, request signing, server-side checks that the client can skip |
+| **Platform** | Exported activities, services and providers, deep links, WebView settings |
+| **Resilience** | Root and tamper detection, obfuscation, what a patched build can do |
+
+---
+
+### `> ls ~/shipped`
+
+Products I designed, built and run. Each repository has the source, tests, CI and a write-up of
+how it is built. All six pass CI. The security notes in each README are where I would start reading.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Arvind0099/formwell"><img src="https://raw.githubusercontent.com/Arvind0099/formwell/main/docs/images/dashboard.png" alt="Formwell dashboard" width="100%"></a><br>
+<b><a href="https://github.com/Arvind0099/formwell">Formwell</a></b> · <a href="https://formwell.arvind.eu.org">live</a><br>
+<sub>Form backend for static sites. PBKDF2 passwords, <code>__Host-</code> session cookies, CSRF guard, HMAC-signed webhooks, layered spam filtering. TypeScript, Hono, D1.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Arvind0099/exampulse"><img src="https://raw.githubusercontent.com/Arvind0099/exampulse/main/docs/images/dashboard.png" alt="ExamPulse dashboard" width="100%"></a><br>
+<b><a href="https://github.com/Arvind0099/exampulse">ExamPulse</a></b> · <a href="https://examfeed.arvind.eu.org">live</a><br>
+<sub>Indian exam notices as a JSON API, RSS and JSON Feed. One scraper per site, each tested against saved pages. Worker reads Supabase through row-level security.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Arvind0099/skilldesk"><img src="https://raw.githubusercontent.com/Arvind0099/skilldesk/main/docs/images/dashboard.png" alt="SkillDesk dashboard" width="100%"></a><br>
+<b><a href="https://github.com/Arvind0099/skilldesk">SkillDesk</a></b> · <a href="https://ssc.arvind.eu.org">live</a><br>
+<sub>SSC typing and stenography practice with exam-style scoring. The daily leaderboard is re-scored on the server from the typed text, so a client cannot post a fake score.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Arvind0099/lumen-studio"><img src="https://raw.githubusercontent.com/Arvind0099/lumen-studio/main/docs/images/studio.png" alt="Lumen Studio" width="100%"></a><br>
+<b><a href="https://github.com/Arvind0099/lumen-studio">Lumen Studio</a></b> · <a href="https://lumen.arvind.eu.org">live</a><br>
+<sub>AI image and writing studio with an OpenAI-compatible API. Engine pool with shared state in KV, streaming chat, per-IP rate limits.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Arvind0099/gharnaksha-3d"><img src="https://raw.githubusercontent.com/Arvind0099/gharnaksha-3d/main/docs/images/plan-and-model.png" alt="GharNaksha 3D plan and model" width="100%"></a><br>
+<b><a href="https://github.com/Arvind0099/gharnaksha-3d">GharNaksha 3D</a></b> · <a href="https://maps.arvind.eu.org">live</a><br>
+<sub>House-plan designer: automatic 2D plans and a 3D walk-through from one JSON model. Plain ES modules and three.js, no build step.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Arvind0099/kundali-pro"><img src="https://raw.githubusercontent.com/Arvind0099/kundali-pro/main/docs/images/charts.png" alt="Kundali Pro divisional charts" width="100%"></a><br>
+<b><a href="https://github.com/Arvind0099/kundali-pro">Kundali Pro</a></b> · <a href="https://kundali.arvind.eu.org">live</a><br>
+<sub>Vedic birth-chart engine computed from an ephemeris. One pure JavaScript engine shared by the browser, the Worker API and the tests.</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>All 16 live products are on <a href="https://prashantlabs.me/#work">prashantlabs.me</a>.</sub></p>
+
+---
+
+### `> ls ~/stack`
+
+**Reverse engineering and security**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,python,c,cpp,java,kotlin,js,bash&theme=dark" alt="Languages"/>
-</p>
-
-**Backend, Infra & Data**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,docker,linux,nginx,redis,postgres,mongodb,githubactions,heroku&theme=dark" alt="Backend"/>
-</p>
-
-**Reverse Engineering & Security**
-
-<p>
-  <img src="https://img.shields.io/badge/Ghidra-E21B1B?style=for-the-badge&logo=ghidra&logoColor=white" alt="Ghidra"/>
+  <img src="https://img.shields.io/badge/Ghidra-E21B1B?style=for-the-badge&logoColor=white" alt="Ghidra"/>
   <img src="https://img.shields.io/badge/jadx-0B0F19?style=for-the-badge&logo=android&logoColor=3DDC84" alt="jadx"/>
   <img src="https://img.shields.io/badge/apktool-0B0F19?style=for-the-badge&logo=android&logoColor=3DDC84" alt="apktool"/>
   <img src="https://img.shields.io/badge/Smali-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Smali"/>
@@ -73,46 +137,49 @@ func main() {
   <img src="https://img.shields.io/badge/IDA-0B0F19?style=for-the-badge&logoColor=white" alt="IDA"/>
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/OWASP_MASVS-0B0F19?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP MASVS"/>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-  <img src="https://img.shields.io/badge/Widevine_DRM-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Widevine DRM"/>
-  <img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bots"/>
+</p>
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,python,ts,js,java,kotlin,c,bash&theme=dark" alt="Go, Python, TypeScript, JavaScript, Java, Kotlin, C, Bash"/>
+</p>
+
+**Backend, infra and data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cloudflare,workers,fastapi,docker,linux,nginx,redis,postgres,mongodb,supabase,githubactions&theme=dark" alt="Cloudflare, Workers, FastAPI, Docker, Linux, Nginx, Redis, PostgreSQL, MongoDB, Supabase, GitHub Actions"/>
 </p>
 
 ---
 
-### 📊 `> ./stats --pretty`
+### `> ls ~/lab`
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Arvind0099&show_icons=true&hide_border=true&bg_color=0a1020&title_color=00ffa3&icon_color=00d4ff&text_color=e6edf3&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arvind0099&layout=compact&hide_border=true&bg_color=0a1020&title_color=00ffa3&text_color=e6edf3&langs_count=6" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Arvind0099&hide_border=true&background=0A1020&ring=00FFA3&fire=A66BFF&currStreakLabel=00FFA3&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6B7A99" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arvind0099&bg_color=0a1020&color=e6edf3&line=00ffa3&point=a66bff&area=true&area_color=00ffa3&hide_border=true" alt="Contribution graph"/>
-</p>
-
----
-
-### 🧪 `> ls ~/lab`
-
-| Area | What I poke at |
+| Area | What I work on |
 | --- | --- |
-| 📱 **Android RE** | APK unpacking, smali patching, native `.so` analysis in Ghidra, Frida hooking |
-| 🎞️ **DRM / Media** | Widevine CDM internals, CENC / CPIX, MP4 decryption pipelines |
-| 🤖 **Telegram** | Pyrogram / Telethon / Go bots — mirror, downloader & utility bots |
-| ⚙️ **Backend** | Go & Python services, REST APIs, workers, Docker deployments |
-| 🛡️ **Security** | Web & mobile pentesting, traffic analysis, CTF-style challenges |
+| 📱 **Android RE** | APK unpacking, smali reading and patching, native `.so` analysis in Ghidra, Frida hooking |
+| 🛡️ **AppSec** | Mobile and web pentesting, traffic analysis with Burp, findings with a proof of concept and a fix |
+| 🎞️ **Media security** | Widevine CDM architecture, CENC / CPIX packaging, DASH and HLS licence flows |
+| ⚙️ **Backend** | Go and Python services, REST APIs, workers, Docker deployments, Cloudflare Workers |
+| 🤖 **Automation** | Telegram bots in Go and Python with async job queues |
 
 ---
 
+### `> ./hire --me`
+
+Looking for a full-time role in **application and mobile security**: Android app testing,
+penetration testing and reverse engineering. Backend work in Go or Python is a good second fit.
+
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9A%A0%EF%B8%8F_research_is_for_learning_%26_authorized_testing_only-0a1020?style=flat-square" alt="Ethics note"/>
+  <a href="https://prashantlabs.me"><b>prashantlabs.me</b></a> · <a href="https://prashantlabs.me/resume"><b>résumé</b></a> · <a href="mailto:contact@prashantlabs.me"><b>contact@prashantlabs.me</b></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffa3,50:00d4ff,100:a66bff&height=110&section=footer" width="100%" alt="footer"/>
+  <img src="https://img.shields.io/badge/research_is_for_learning_%26_authorised_testing_only-0a1020?style=flat-square" alt="Research is for learning and authorised testing only"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffa3,50:00d4ff,100:a66bff&height=110&section=footer" width="100%" alt=""/>
 </p>
