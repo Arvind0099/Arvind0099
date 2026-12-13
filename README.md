@@ -3,19 +3,20 @@
 </p>
 
 <p align="center">
-  <a href="https://prashantlabs.me">
+  <a href="https://github.com/Arvind0099?tab=repositories">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FFA3&center=true&vCenter=true&width=680&lines=Tearing+apart+APKs+one+smali+at+a+time;Ghidra+%7C+Frida+%7C+jadx+%7C+apktool+%7C+Burp;Android+app+security+testing%2C+MASVS-aligned;Go+%26+Python+backends+that+hold+up;16+live+products+on+Cloudflare+Workers" alt="Tearing apart APKs one smali at a time. Ghidra, Frida, jadx, apktool, Burp. Android app security testing. Go and Python backends. 16 live products on Cloudflare Workers."/>
   </a>
 </p>
 
+<!-- links:start (portfolio, résumé and email buttons go here later)
 <p align="center">
   <a href="https://prashantlabs.me"><img src="https://img.shields.io/badge/portfolio-prashantlabs.me-00ffa3?style=for-the-badge&labelColor=0a1020" alt="Portfolio: prashantlabs.me"/></a>
   <a href="https://prashantlabs.me/resume"><img src="https://img.shields.io/badge/r%C3%A9sum%C3%A9-one_page-00d4ff?style=for-the-badge&labelColor=0a1020" alt="Résumé"/></a>
   <a href="mailto:contact@prashantlabs.me"><img src="https://img.shields.io/badge/email-contact%40prashantlabs.me-a66bff?style=for-the-badge&labelColor=0a1020" alt="Email: contact@prashantlabs.me"/></a>
 </p>
+links:end -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/open_to-AppSec_%C2%B7_Android_pentesting_%C2%B7_reverse_engineering-00ffa3?style=flat-square&labelColor=0a1020" alt="Open to AppSec, Android pentesting and reverse engineering roles"/>
   <img src="https://img.shields.io/badge/based_in-Agra%2C_India-00d4ff?style=flat-square&labelColor=0a1020" alt="Based in Agra, India"/>
   <img src="https://img.shields.io/badge/MSc-Physics-a66bff?style=flat-square&labelColor=0a1020" alt="MSc Physics"/>
 </p>
@@ -32,7 +33,7 @@ type Engineer struct {
     Roles     []string
     Languages []string
     Toolbox   []string
-    OpenTo    []string
+    Focus     []string
 }
 
 func main() {
@@ -41,7 +42,7 @@ func main() {
         Roles:     []string{"Android Reverse Engineer", "Application Security Tester", "Backend Developer"},
         Languages: []string{"Go", "Python", "Smali", "TypeScript", "Java / Kotlin", "C"},
         Toolbox:   []string{"jadx", "apktool", "Ghidra", "IDA", "Frida", "Burp Suite", "Wireshark"},
-        OpenTo:    []string{"AppSec", "Android pentesting", "Reverse engineering", "Go backend"},
+        Focus:     []string{"AppSec", "Android pentesting", "Reverse engineering", "Go backend"},
     }
     _ = me
 }
@@ -120,7 +121,9 @@ how it is built. All six pass CI. The security notes in each README are where I 
 </tr>
 </table>
 
+<!-- more-products (link to the full list goes here later)
 <p align="center"><sub>All 16 live products are on <a href="https://prashantlabs.me/#work">prashantlabs.me</a>.</sub></p>
+-->
 
 ---
 
@@ -167,7 +170,8 @@ how it is built. All six pass CI. The security notes in each README are where I 
 
 ---
 
-### `> ./hire --me`
+<!-- hire:start (open-to-work section goes here later)
+### `> ./hire`
 
 Looking for a full-time role in **application and mobile security**: Android app testing,
 penetration testing and reverse engineering. Backend work in Go or Python is a good second fit.
@@ -175,6 +179,7 @@ penetration testing and reverse engineering. Backend work in Go or Python is a g
 <p align="center">
   <a href="https://prashantlabs.me"><b>prashantlabs.me</b></a> · <a href="https://prashantlabs.me/resume"><b>résumé</b></a> · <a href="mailto:contact@prashantlabs.me"><b>contact@prashantlabs.me</b></a>
 </p>
+hire:end -->
 
 <p align="center">
   <img src="https://img.shields.io/badge/research_is_for_learning_%26_authorised_testing_only-0a1020?style=flat-square" alt="Research is for learning and authorised testing only"/>
