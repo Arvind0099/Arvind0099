@@ -52,7 +52,7 @@ func main() {
 - 🛡️ **Application security testing**: static and dynamic analysis, traffic interception, auth and storage review, mapped to **OWASP MASVS**
 - 🎞️ I study how paid video is protected: **Widevine architecture, CENC / CPIX packaging, licence flows**
 - ⚙️ **Backends in Go and Python**: APIs, workers, queues, bots that run 24/7
-- 🚀 I ship: **16 live products** on Cloudflare Workers, six of them open source below
+- 🚀 I ship: **16 live products** on Cloudflare Workers plus self-hosted tools, eight of them open source below
 
 ---
 
@@ -80,9 +80,21 @@ flowchart LR
 ### `> ls ~/shipped`
 
 Products I designed, built and run. Each repository has the source, tests, CI and a write-up of
-how it is built. All six pass CI. The security notes in each README are where I would start reading.
+how it is built. All eight pass CI. The security notes in each README are where I would start reading.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Arvind0099/uncc"><img src="https://raw.githubusercontent.com/Arvind0099/uncc/main/.github/assets/social-preview.png" alt="UNCC: Unacademy lesson renderer" width="100%"></a><br>
+<b><a href="https://github.com/Arvind0099/uncc">UNCC</a></b> · <a href="https://github.com/Arvind0099/uncc/releases/latest">download</a><br>
+<sub>Rebuilds a lesson as a real 720p MP4 from the player's event log and webcam: live ink, laser, zoom, green-screen keying. 300+ fps, frame-exact regression tests, fits a 512 MB dyno. Go, ffmpeg, x264.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Arvind0099/telebatch"><img src="https://raw.githubusercontent.com/Arvind0099/telebatch/main/docs/images/queue.jpg" alt="TeleBatch queue dashboard" width="100%"></a><br>
+<b><a href="https://github.com/Arvind0099/telebatch">TeleBatch</a></b> · <a href="https://github.com/Arvind0099/telebatch/releases/latest">release</a><br>
+<sub>Self-hosted TXT downloader and uploader for Telegram: send a .txt of links, every file is downloaded (yt-dlp, HLS), uploaded to your channel and catalogued. Live dashboard, REST API, runs in 512 MB. Python, Pyrogram.</sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Arvind0099/formwell"><img src="https://raw.githubusercontent.com/Arvind0099/formwell/main/docs/images/dashboard.png" alt="Formwell dashboard" width="100%"></a><br>
